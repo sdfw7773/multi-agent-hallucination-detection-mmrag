@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 密钥（绝不提交）
+.env
+*.key
+
+# 运行产物
+runs/
+.cache/
+*.db
+
+# 原始数据（只保留说明文档，数据本身不入库）
+data/raw/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
